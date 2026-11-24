@@ -14,7 +14,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Rafael Silva · Cientista de Dados e IA">
   <!-- Ao publicar novos projetos, atualize as contagens aqui e nos números do hero -->
-  <meta property="og:description" content="IA Generativa, Machine Learning, MLOps, AWS, Azure e Databricks: 30 projetos com código no GitHub e 11 dashboards Power BI.">
+  <meta property="og:description" content="IA Generativa, Machine Learning, MLOps, AWS, Azure e Databricks: 31 projetos com código no GitHub e 11 dashboards Power BI.">
   <meta property="og:url" content="https://rafaelsilva89.github.io/portfolioProjetos/">
   <meta property="og:image" content="https://rafaelsilva89.github.io/portfolioProjetos/images/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -112,7 +112,7 @@
         <ul class="stats" aria-label="Resumo">
           <li><strong>15+</strong><span>anos resolvendo problemas de negócio</span></li>
           <li><strong>5+</strong><span>anos em Dados e IA</span></li>
-          <li><strong>41</strong><span>projetos e dashboards publicados</span></li>
+          <li><strong>42</strong><span>projetos e dashboards publicados</span></li>
           <li><strong>2</strong><span>pós-graduações em IA (FIAP)</span></li>
         </ul>
       </div>
@@ -128,10 +128,10 @@
         </header>
 
         <div class="filters" role="group" aria-label="Filtrar projetos por tema">
-          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Todos <span class="count">47</span></button>
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Todos <span class="count">48</span></button>
           <button type="button" class="filter" data-filter="ia" aria-pressed="false"><span class="lbl-full">Inteligência Artificial</span><span class="lbl-short" aria-hidden="true">IA</span> <span class="count">3</span></button>
           <button type="button" class="filter" data-filter="aws" aria-pressed="false">Nuvem AWS <span class="count">10</span></button>
-          <button type="button" class="filter" data-filter="az" aria-pressed="false">Nuvem Azure <span class="count">1</span></button>
+          <button type="button" class="filter" data-filter="az" aria-pressed="false">Nuvem Azure <span class="count">2</span></button>
           <button type="button" class="filter" data-filter="ds" aria-pressed="false">Ciência de Dados <span class="count">14</span></button>
           <button type="button" class="filter" data-filter="ml" aria-pressed="false">MLOps <span class="count">1</span></button>
           <button type="button" class="filter" data-filter="db" aria-pressed="false">Databricks <span class="count">1</span></button>
@@ -460,6 +460,30 @@
         <div class="group" data-group="az" data-more="Ver todos os projetos de Nuvem Azure ({n})">
           <h3 class="group-title"><span class="dot dot-az" aria-hidden="true"></span>Nuvem Azure</h3>
           <div class="grid">
+
+            <article class="card">
+              <a class="card-media" href="https://github.com/RafaelSilva89/microsoft-azure-foundry-ai-agents-rag" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="images/projects/az-foundry-rag.webp" width="800" height="450" loading="lazy" alt="">
+              </a>
+              <div class="card-body">
+                <span class="tag tag-az">Nuvem Azure · IA Generativa</span>
+                <h4>Agente RAG no Microsoft Foundry com Azure AI Search</h4>
+                <p class="card-summary">Assistente de receitas que responde só com base em dois PDFs e cita o arquivo de onde tirou cada informação, montado de ponta a ponta no portal da Azure.</p>
+                <p class="metric"><strong>12</strong> etapas documentadas, com 58 prints e diagramas explicados para leigos</p>
+                <ul class="chips" aria-label="Tecnologias"><li>Microsoft Foundry</li><li>gpt-5</li><li>text-embedding-3-small</li><li>Azure AI Search</li><li>Foundry IQ</li><li>Blob Storage</li><li>Identidade gerenciada</li><li>IAM</li></ul>
+                <details>
+                  <summary>Ver estudo de caso</summary>
+                  <dl>
+                    <dt>Problema</dt><dd>Um modelo de linguagem não conhece os seus documentos e, quando não sabe a resposta, pode inventar uma convincente.</dd>
+                    <dt>Solução</dt><dd>Os PDFs ficam num contêiner privado; o AI Search os quebra em trechos, gera os vetores com o text-embedding-3-small e monta um índice vetorial. O agente consulta esse índice pela knowledge base do Foundry IQ e o gpt-5 responde só com os trechos recuperados.</dd>
+                    <dt>Destaques</dt><dd><ul><li>Plano de controle × plano de dados: por que ser Proprietário não bastava para criar agentes</li><li>Identidade gerenciada do AI Search, sem senha, com funções de leitura de menor privilégio</li><li>Busca híbrida + semântica e resposta sempre com a fonte</li></ul></dd>
+                  </dl>
+                </details>
+                <a class="btn btn-primary btn-sm card-cta" href="https://github.com/RafaelSilva89/microsoft-azure-foundry-ai-agents-rag" target="_blank" rel="noopener">
+                  <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-github"/></svg>Ver no GitHub<span class="sr-only">: Agente RAG no Microsoft Foundry com Azure AI Search (abre em nova aba)</span><svg aria-hidden="true" focusable="false" class="icon icon-sm"><use href="#i-arrow"/></svg>
+                </a>
+              </div>
+            </article>
 
             <article class="card">
               <a class="card-media" href="https://github.com/RafaelSilva89/microsoft-azure-foundry-ai-agents" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
