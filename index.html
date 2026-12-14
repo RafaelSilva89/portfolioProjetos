@@ -14,7 +14,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Rafael Silva · Cientista de Dados e IA">
   <!-- Ao publicar novos projetos, atualize as contagens aqui e nos números do hero -->
-  <meta property="og:description" content="IA Generativa, Machine Learning, MLOps, AWS, Azure e Databricks: 31 projetos com código no GitHub e 11 dashboards Power BI.">
+  <meta property="og:description" content="IA Generativa, Agentes de IA, Machine Learning, MLOps, AWS, Azure e Databricks: 36 projetos com código no GitHub e 11 dashboards Power BI.">
   <meta property="og:url" content="https://rafaelsilva89.github.io/portfolioProjetos/">
   <meta property="og:image" content="https://rafaelsilva89.github.io/portfolioProjetos/images/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -112,7 +112,7 @@
         <ul class="stats" aria-label="Resumo">
           <li><strong>15+</strong><span>anos resolvendo problemas de negócio</span></li>
           <li><strong>5+</strong><span>anos em Dados e IA</span></li>
-          <li><strong>42</strong><span>projetos e dashboards publicados</span></li>
+          <li><strong>47</strong><span>projetos e dashboards publicados</span></li>
           <li><strong>2</strong><span>pós-graduações em IA (FIAP)</span></li>
         </ul>
       </div>
@@ -128,8 +128,9 @@
         </header>
 
         <div class="filters" role="group" aria-label="Filtrar projetos por tema">
-          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Todos <span class="count">48</span></button>
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Todos <span class="count">53</span></button>
           <button type="button" class="filter" data-filter="ia" aria-pressed="false"><span class="lbl-full">Inteligência Artificial</span><span class="lbl-short" aria-hidden="true">IA</span> <span class="count">3</span></button>
+          <button type="button" class="filter" data-filter="ag" aria-pressed="false">Agentes de IA <span class="count">5</span></button>
           <button type="button" class="filter" data-filter="aws" aria-pressed="false">Nuvem AWS <span class="count">10</span></button>
           <button type="button" class="filter" data-filter="az" aria-pressed="false">Nuvem Azure <span class="count">2</span></button>
           <button type="button" class="filter" data-filter="ds" aria-pressed="false">Ciência de Dados <span class="count">14</span></button>
@@ -211,6 +212,134 @@
                 </details>
                 <a class="btn btn-primary btn-sm card-cta" href="https://github.com/RafaelSilva89/algoritmo_genetico_logistica" target="_blank" rel="noopener">
                   <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-github"/></svg>Ver no GitHub<span class="sr-only">: Rotas de Entrega de Medicamentos com Algoritmo Genético (abre em nova aba)</span><svg aria-hidden="true" focusable="false" class="icon icon-sm"><use href="#i-arrow"/></svg>
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Agentes de IA -->
+        <div class="group" data-group="ag" data-more="Ver todos os projetos de Agentes de IA ({n})">
+          <h3 class="group-title"><span class="dot dot-ag" aria-hidden="true"></span>Agentes de IA</h3>
+          <div class="grid">
+
+            <article class="card">
+              <a class="card-media" href="https://github.com/RafaelSilva89/dsa-agentes-ia-langgraph-human-in-the-loop" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="images/projects/ag-langgraph.webp" width="800" height="450" loading="lazy" alt="">
+              </a>
+              <div class="card-body">
+                <span class="tag tag-ag">Agentes de IA · Human-in-the-Loop</span>
+                <h4>Agentes com LangGraph e Human-in-the-Loop</h4>
+                <p class="card-summary">Dois agentes pesquisam na internet, respondem a uma pergunta e só continuam se uma pessoa autorizar, com um LLM open-source rodando no próprio computador.</p>
+                <p class="metric"><strong>8</strong> etapas, de um LLM que não sabia a resposta a um fluxo multi-agente com supervisão humana</p>
+                <ul class="chips" aria-label="Tecnologias"><li>LangGraph</li><li>LangChain</li><li>Ollama</li><li>llama3.2</li><li>DuckDuckGo</li><li>Wikipedia</li><li>Python</li></ul>
+                <details>
+                  <summary>Ver estudo de caso</summary>
+                  <dl>
+                    <dt>Problema</dt><dd>Um LLM sozinho não conhece fatos posteriores ao seu treinamento e, mesmo quando pesquisa, pode errar com tom de certeza.</dd>
+                    <dt>Solução</dt><dd>Grafo em LangGraph com estado compartilhado e edges condicionais: o primeiro agente busca no DuckDuckGo e responde; o fluxo para e pergunta se deve continuar; com o aval da pessoa, o segundo agente consulta a Wikipedia.</dd>
+                    <dt>Destaques</dt><dd><ul><li>O mesmo modelo passou a responder uma pergunta que, sozinho, não sabia</li><li>Sem chave de API nem custo por uso: o llama3.2 roda localmente com o Ollama</li><li>Erros e limites documentados, incluindo uma execução em que o agente pesquisou e errou</li></ul></dd>
+                  </dl>
+                </details>
+                <a class="btn btn-primary btn-sm card-cta" href="https://github.com/RafaelSilva89/dsa-agentes-ia-langgraph-human-in-the-loop" target="_blank" rel="noopener">
+                  <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-github"/></svg>Ver no GitHub<span class="sr-only">: Agentes com LangGraph e Human-in-the-Loop (abre em nova aba)</span><svg aria-hidden="true" focusable="false" class="icon icon-sm"><use href="#i-arrow"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="card">
+              <a class="card-media" href="https://github.com/RafaelSilva89/dsa-time-juridico-agentes-ia-crewai-docker" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="images/projects/ag-juridico.webp" width="800" height="450" loading="lazy" alt="">
+              </a>
+              <div class="card-body">
+                <span class="tag tag-ag">Agentes de IA · API</span>
+                <h4>Time Jurídico de Agentes com CrewAI e Docker</h4>
+                <p class="card-summary">Três agentes pesquisam um tema jurídico, organizam o material e escrevem um relatório, disponível para outras aplicações por uma API em Docker.</p>
+                <p class="metric"><strong>3</strong> agentes em sequência: pesquisador, assistente jurídico e criador de relatórios</p>
+                <ul class="chips" aria-label="Tecnologias"><li>CrewAI</li><li>GPT-4o</li><li>LangChain</li><li>FastAPI</li><li>Uvicorn</li><li>Docker</li><li>DuckDuckGo</li><li>Wikipedia</li></ul>
+                <details>
+                  <summary>Ver estudo de caso</summary>
+                  <dl>
+                    <dt>Problema</dt><dd>Pesquisar um tema jurídico, organizar as informações e redigir um relatório toma tempo, e um script no terminal só serve a quem tem o código.</dd>
+                    <dt>Solução</dt><dd>Time em CrewAI com o GPT-4o, em que o resultado de cada agente serve de contexto para o próximo. A FastAPI recebe o tema em <code>POST /execute</code>, valida o pedido e devolve o relatório em JSON, com o Uvicorn dentro de um container Docker.</dd>
+                    <dt>Destaques</dt><dd><ul><li>Do teste local ao consumo da API por uma aplicação cliente, em 4 etapas</li><li>Pedido sem tema é recusado antes de acionar os agentes, sem gastar créditos</li><li>Chave da OpenAI fora do código e da imagem Docker</li><li>Ponto de partida para a pesquisa, sem substituir um profissional do Direito</li></ul></dd>
+                  </dl>
+                </details>
+                <a class="btn btn-primary btn-sm card-cta" href="https://github.com/RafaelSilva89/dsa-time-juridico-agentes-ia-crewai-docker" target="_blank" rel="noopener">
+                  <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-github"/></svg>Ver no GitHub<span class="sr-only">: Time Jurídico de Agentes com CrewAI e Docker (abre em nova aba)</span><svg aria-hidden="true" focusable="false" class="icon icon-sm"><use href="#i-arrow"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="card">
+              <a class="card-media" href="https://github.com/RafaelSilva89/dsa-reasoning-rag-multi-agentes-ia" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="images/projects/ag-reasoning-rag.webp" width="800" height="450" loading="lazy" alt="">
+              </a>
+              <div class="card-body">
+                <span class="tag tag-ag">Agentes de IA · RAG</span>
+                <h4>Multi-Agente com Reasoning e RAG</h4>
+                <p class="card-summary">Time de agentes que cruza notícias, dados de mercado e o relatório anual da Nvidia para relacionar os fatos jurídicos e financeiros da empresa.</p>
+                <p class="metric"><strong>5</strong> setups de agentes, do agente único ao time com raciocínio e RAG, e o deploy do mais completo</p>
+                <ul class="chips" aria-label="Tecnologias"><li>phidata</li><li>GPT-4o</li><li>RAG</li><li>LanceDB</li><li>text-embedding-3-small</li><li>Yahoo Finance</li><li>DuckDuckGo</li><li>Streamlit</li></ul>
+                <details>
+                  <summary>Ver estudo de caso</summary>
+                  <dl>
+                    <dt>Problema</dt><dd>Perguntas complexas exigem mais de uma fonte, e um time simples de agentes só coloca as respostas lado a lado, sem relacioná-las.</dd>
+                    <dt>Solução</dt><dd>Um coordenador com raciocínio delega a busca de notícias e a consulta ao Yahoo Finance a dois especialistas, recupera trechos do relatório anual 2024 da Nvidia no LanceDB e entrega uma resposta única numa web app em Streamlit.</dd>
+                    <dt>Destaques</dt><dd><ul><li>Cada script acrescenta uma camada: ferramentas, time, raciocínio, RAG e deploy</li><li>Mesmo caso em todos os setups, para comparar o que cada técnica acrescenta</li><li>A web app reaproveita o banco vetorial pronto, sem reindexar o PDF</li></ul></dd>
+                  </dl>
+                </details>
+                <a class="btn btn-primary btn-sm card-cta" href="https://github.com/RafaelSilva89/dsa-reasoning-rag-multi-agentes-ia" target="_blank" rel="noopener">
+                  <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-github"/></svg>Ver no GitHub<span class="sr-only">: Multi-Agente com Reasoning e RAG (abre em nova aba)</span><svg aria-hidden="true" focusable="false" class="icon icon-sm"><use href="#i-arrow"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="card">
+              <a class="card-media" href="https://github.com/RafaelSilva89/dsa-time-agentes-ia-inteligencia-mercado" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="images/projects/ag-mercado.webp" width="800" height="450" loading="lazy" alt="">
+              </a>
+              <div class="card-body">
+                <span class="tag tag-ag">Agentes de IA · Finanças</span>
+                <h4>Inteligência de Mercado com Time de Agentes</h4>
+                <p class="card-summary">Web app em que um time de agentes pesquisa empresas e ativos e devolve um relatório com recomendações de analistas, notícias e fontes.</p>
+                <p class="metric"><strong>3</strong> versões do mesmo time: terminal, relatório em arquivo e web app</p>
+                <ul class="chips" aria-label="Tecnologias"><li>phidata</li><li>Groq</li><li>gpt-oss-120b</li><li>yfinance</li><li>DuckDuckGo</li><li>Streamlit</li><li>Altair</li></ul>
+                <details>
+                  <summary>Ver estudo de caso</summary>
+                  <dl>
+                    <dt>Problema</dt><dd>Acompanhar uma empresa exige juntar cotações, recomendações de analistas e notícias espalhadas em várias fontes.</dd>
+                    <dt>Solução</dt><dd>Um agente líder divide a tarefa entre o analista financeiro (Yahoo Finance) e o pesquisador web (DuckDuckGo) e consolida um relatório único. A interface em Streamlit aceita pergunta livre e mostra um painel de mercado ao lado.</dd>
+                    <dt>Destaques</dt><dd><ul><li>Relatório com as fontes, pronto para baixar</li><li>Gráficos de cotação e volume independentes dos agentes, com cache de 15 minutos</li><li>Falta de internet, ativo sem dados ou falha dos agentes viram avisos na tela</li></ul></dd>
+                  </dl>
+                </details>
+                <a class="btn btn-primary btn-sm card-cta" href="https://github.com/RafaelSilva89/dsa-time-agentes-ia-inteligencia-mercado" target="_blank" rel="noopener">
+                  <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-github"/></svg>Ver no GitHub<span class="sr-only">: Inteligência de Mercado com Time de Agentes (abre em nova aba)</span><svg aria-hidden="true" focusable="false" class="icon icon-sm"><use href="#i-arrow"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="card">
+              <a class="card-media" href="https://github.com/RafaelSilva89/dsa-day-trade-analytics-agentes-ia-aws" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="images/projects/ag-daytrade.webp" width="800" height="450" loading="lazy" alt="">
+              </a>
+              <div class="card-body">
+                <span class="tag tag-ag">Agentes de IA · Nuvem AWS</span>
+                <h4>Day Trade Analytics com Agentes na AWS</h4>
+                <p class="card-summary">App que analisa ações da Nasdaq com um time de agentes de IA, publicada em uma EC2 na AWS e acessível pelo navegador.</p>
+                <p class="metric"><strong>11</strong> fases documentadas, da chave de API à app no ar e ao controle de custos</p>
+                <ul class="chips" aria-label="Tecnologias"><li>phidata</li><li>Groq</li><li>gpt-oss-120b</li><li>Streamlit</li><li>Plotly</li><li>yfinance</li><li>Amazon EC2</li><li>VPC</li></ul>
+                <details>
+                  <summary>Ver estudo de caso</summary>
+                  <dl>
+                    <dt>Problema</dt><dd>Uma app que só roda no computador de quem a criou não chega ao usuário: é preciso criar a rede, o servidor e liberar só o acesso necessário.</dd>
+                    <dt>Solução</dt><dd>O time de agentes (phidata + Groq) resume recomendações e notícias da ação, e a app desenha os gráficos com Plotly. Tudo roda em uma EC2 dentro de uma VPC própria, com a porta da app liberada no Security Group e execução em segundo plano.</dd>
+                    <dt>Destaques</dt><dd><ul><li>Quatro gráficos: preço, candlestick, médias móveis e volume</li><li>Quatro falhas diagnosticadas e corrigidas, como modelos desativados e bloqueio do Yahoo Finance</li><li>Guia passo a passo com comandos, validações e encerramento dos recursos</li></ul></dd>
+                  </dl>
+                </details>
+                <a class="btn btn-primary btn-sm card-cta" href="https://github.com/RafaelSilva89/dsa-day-trade-analytics-agentes-ia-aws" target="_blank" rel="noopener">
+                  <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-github"/></svg>Ver no GitHub<span class="sr-only">: Day Trade Analytics com Agentes na AWS (abre em nova aba)</span><svg aria-hidden="true" focusable="false" class="icon icon-sm"><use href="#i-arrow"/></svg>
                 </a>
               </div>
             </article>
@@ -1324,7 +1453,7 @@
         <div class="skills">
           <div class="skill">
             <h3>IA Generativa e Agentes</h3>
-            <ul class="chips"><li>LLMs</li><li>RAG</li><li>LangChain</li><li>LangGraph</li><li>CrewAI</li><li>OpenAI API</li><li>Prompt Engineering</li></ul>
+            <ul class="chips"><li>LLMs</li><li>RAG</li><li>LangChain</li><li>LangGraph</li><li>CrewAI</li><li>phidata</li><li>Ollama</li><li>OpenAI API</li><li>Prompt Engineering</li></ul>
           </div>
           <div class="skill">
             <h3>Machine Learning</h3>

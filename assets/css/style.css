@@ -26,6 +26,7 @@
   --c-db: #b42318;  --c-db-bg: #fde8e6;
   --c-az: #0369a1;  --c-az-bg: #e0f2fe;
   --c-ml: #15803d;  --c-ml-bg: #dcfce7;
+  --c-ag: #be185d;  --c-ag-bg: #fce7f3;
 
   --radius: 14px;
   --radius-sm: 8px;
@@ -59,6 +60,7 @@
     --c-db: #fca5a5;  --c-db-bg: #3b1716;
     --c-az: #7dd3fc;  --c-az-bg: #0c2a3d;
     --c-ml: #86efac;  --c-ml-bg: #12301c;
+    --c-ag: #f9a8d4;  --c-ag-bg: #3d1530;
     color-scheme: dark;
   }
 }
@@ -87,6 +89,7 @@
   --c-db: #fca5a5;  --c-db-bg: #3b1716;
   --c-az: #7dd3fc;  --c-az-bg: #0c2a3d;
   --c-ml: #86efac;  --c-ml-bg: #12301c;
+  --c-ag: #f9a8d4;  --c-ag-bg: #3d1530;
   color-scheme: dark;
 }
 
@@ -508,6 +511,7 @@ html:not(.js) .filters { display: none; }
 .dot-db { background: var(--c-db); }
 .dot-az { background: var(--c-az); }
 .dot-ml { background: var(--c-ml); }
+.dot-ag { background: var(--c-ag); }
 .group-sub { max-width: 72ch; margin: -8px 0 20px; color: var(--text-muted); }
 
 .grid {
@@ -585,6 +589,7 @@ html:not(.js) .filters { display: none; }
 .tag-db { color: var(--c-db); background: var(--c-db-bg); }
 .tag-az { color: var(--c-az); background: var(--c-az-bg); }
 .tag-ml { color: var(--c-ml); background: var(--c-ml-bg); }
+.tag-ag { color: var(--c-ag); background: var(--c-ag-bg); }
 /* Cards de guia: dois botões (guia e estrutura) lado a lado */
 .card-ctas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
 .card-ctas .card-cta { margin-top: 0; }
