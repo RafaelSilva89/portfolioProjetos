@@ -14,7 +14,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Rafael Silva · Cientista de Dados e IA">
   <!-- Ao publicar novos projetos, atualize as contagens aqui e nos números do hero -->
-  <meta property="og:description" content="IA Generativa, Agentes de IA, Machine Learning, MLOps, AWS, Azure e Databricks: 36 projetos com código no GitHub e 11 dashboards Power BI.">
+  <meta property="og:description" content="IA Generativa, Agentes de IA, Machine Learning, MLOps, AWS, Azure e Databricks: 37 projetos com código no GitHub e 11 dashboards Power BI.">
   <meta property="og:url" content="https://rafaelsilva89.github.io/portfolioProjetos/">
   <meta property="og:image" content="https://rafaelsilva89.github.io/portfolioProjetos/images/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -112,7 +112,7 @@
         <ul class="stats" aria-label="Resumo">
           <li><strong>15+</strong><span>anos resolvendo problemas de negócio</span></li>
           <li><strong>5+</strong><span>anos em Dados e IA</span></li>
-          <li><strong>47</strong><span>projetos e dashboards publicados</span></li>
+          <li><strong>48</strong><span>projetos e dashboards publicados</span></li>
           <li><strong>2</strong><span>pós-graduações em IA (FIAP)</span></li>
         </ul>
       </div>
@@ -128,9 +128,9 @@
         </header>
 
         <div class="filters" role="group" aria-label="Filtrar projetos por tema">
-          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Todos <span class="count">53</span></button>
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Todos <span class="count">54</span></button>
           <button type="button" class="filter" data-filter="ia" aria-pressed="false"><span class="lbl-full">Inteligência Artificial</span><span class="lbl-short" aria-hidden="true">IA</span> <span class="count">3</span></button>
-          <button type="button" class="filter" data-filter="ag" aria-pressed="false">Agentes de IA <span class="count">5</span></button>
+          <button type="button" class="filter" data-filter="ag" aria-pressed="false">Agentes de IA <span class="count">6</span></button>
           <button type="button" class="filter" data-filter="aws" aria-pressed="false">Nuvem AWS <span class="count">10</span></button>
           <button type="button" class="filter" data-filter="az" aria-pressed="false">Nuvem Azure <span class="count">2</span></button>
           <button type="button" class="filter" data-filter="ds" aria-pressed="false">Ciência de Dados <span class="count">14</span></button>
@@ -223,6 +223,30 @@
         <div class="group" data-group="ag" data-more="Ver todos os projetos de Agentes de IA ({n})">
           <h3 class="group-title"><span class="dot dot-ag" aria-hidden="true"></span>Agentes de IA</h3>
           <div class="grid">
+
+            <article class="card">
+              <a class="card-media" href="https://github.com/RafaelSilva89/rag-medalhao-agente-vendas" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="images/projects/ag-rag-medalhao.webp" width="800" height="450" loading="lazy" alt="">
+              </a>
+              <div class="card-body">
+                <span class="tag tag-ag">Agentes de IA · RAG</span>
+                <h4>Agente de Vendas com RAG e Arquitetura Medalhão</h4>
+                <p class="card-summary">Agente que responde perguntas de negócio em português sobre uma base de vendas, só com dados tratados numa arquitetura medalhão, citando a fonte e admitindo quando não sabe.</p>
+                <p class="metric"><strong>R$ 4,11 mi</strong> de faturamento correto, contra R$ 7,69 mi somando a base suja, depois de 3.039 correções registradas</p>
+                <ul class="chips" aria-label="Tecnologias"><li>Pandas</li><li>Medalhão</li><li>phidata</li><li>GPT-4o</li><li>LanceDB</li><li>FastAPI</li><li>Streamlit</li><li>Docker</li><li>AWS</li></ul>
+                <details>
+                  <summary>Ver estudo de caso</summary>
+                  <dl>
+                    <dt>Problema</dt><dd>A base tinha vendas repetidas, datas em 8 formatos, valores como texto e até um campo com <em>prompt injection</em>. Um LLM ligado direto nos arquivos responderia errado, com tom de certeza.</dd>
+                    <dt>Solução</dt><dd>Bronze → Silver → Gold transforma 5 CSVs em 647 documentos (1 registro = 1 chunk). O RAG no LanceDB entrega os 5 mais parecidos (similaridade ≥ 0,45); o coordenador GPT-4o (temperatura 0) cita o id do documento e passa as contas a um Agente Matemático, que calcula em Python. Servido por FastAPI + Streamlit em Docker e publicado numa EC2 com HTTPS.</dd>
+                    <dt>Destaques</dt><dd><ul><li>28 tipos de problema tratados e 54 registros em quarentena, nenhum apagado em silêncio</li><li>Duas camadas de defesa contra <em>prompt injection</em>: nos dados e nas instruções do agente</li><li>Deploy na AWS por cerca de US$ 4/mês, com Caddy e certificado gratuito</li><li>Erros documentados, como o threshold na escala errada e o <code>reasoning</code> que piorou as respostas</li></ul></dd>
+                  </dl>
+                </details>
+                <a class="btn btn-primary btn-sm card-cta" href="https://github.com/RafaelSilva89/rag-medalhao-agente-vendas" target="_blank" rel="noopener">
+                  <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-github"/></svg>Ver no GitHub<span class="sr-only">: Agente de Vendas com RAG e Arquitetura Medalhão (abre em nova aba)</span><svg aria-hidden="true" focusable="false" class="icon icon-sm"><use href="#i-arrow"/></svg>
+                </a>
+              </div>
+            </article>
 
             <article class="card">
               <a class="card-media" href="https://github.com/RafaelSilva89/dsa-agentes-ia-langgraph-human-in-the-loop" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
